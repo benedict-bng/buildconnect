@@ -1,0 +1,168 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f7;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background: #0d2147;
+    color: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.icon {
+    color: #ff8c22;
+}
+
+.nav-buttons a {
+    margin-left: 15px;
+}
+
+/* LOGIN BUTTON */
+.btn-login {
+    padding: 10px 22px;
+    background: #25385a;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    border: 1px solid #4a5e82;
+}
+
+/* SIGNUP BUTTON */
+.btn-signup {
+    padding: 10px 22px;
+    background: #ff8c22;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+/* HERO SECTION */
+.hero {
+    background: #0d2147;
+    color: white;
+    padding: 100px 50px;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 22px;
+    max-width: 700px;
+    margin-bottom: 30px;
+    color: #c7d4e3;
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.btn-orange {
+    padding: 16px 35px;
+    background: #ff8c22;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 15px;
+}
+
+.btn-outline {
+    padding: 16px 35px;
+    border: 2px solid #4a5e82;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* FEATURES SECTION */
+.features {
+    text-align: center;
+    padding: 80px 60px;
+    background: white;
+}
+
+.features h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.features-sub {
+    color: #556;
+    margin-top: -10px;
+}
+
+.feature-boxes {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 40px;
+}
+
+.feature-card {
+    width: 280px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #ff8c22;
+}
+
+/* CTA APPLY SECTION */
+.cta-section {
+    background: #0d2147;
+    color: white;
+    text-align: center;
+    padding: 80px 50px;
+}
+
+.cta-section h2 {
+    font-size: 38px;
+}
+
+.btn-orange-large {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 18px 45px;
+    background: #ff8c22;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+}
+
+/* FOOTER */
+footer {
+    background: #0d2147;
+    color: #cfd7e2;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-logo {
+    font-size: 26px;
+    font-weight: bold;
+}
